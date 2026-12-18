@@ -2,6 +2,7 @@
 
 Wird von der AppFactory gepflegt; Änderungen an `templates/` werden überschrieben.
 
+- [anonymfrage](templates/anonymfrage.xml)
 - [dokument-anonymisierung](templates/dokument-anonymisierung.xml)
 - [ftp-webpage](templates/ftp-webpage.xml)
 - [homelab-dashboard](templates/homelab-dashboard.xml)
